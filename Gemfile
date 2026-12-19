@@ -5,6 +5,6 @@ ruby file: ".ruby-version"
 source "https://rubygems.org"
 
 gem "caliber", "~> 0.99"
-gem "debug", "~> 1.11"
+gem "debug", "~> 1.13"
 gem "git-lint", "~> 11.0"
 gem "rake", "~> 13.4"
